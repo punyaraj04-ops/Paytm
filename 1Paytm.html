@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paytm</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        nav{
+            background-color: white;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo{
+            color: white;
+            display: flex;
+            text-decoration: none;
+        }
+        .nav-links{
+            list-style: none;
+            display: flex;
+            gap: 35px;
+        }
+        .nav-links .sign{
+            height: 30px;
+            width: 120px;
+            border-radius: 20%;
+            background-color: #1495bd;
+            position: absolute;
+            left: 1190px;
+        }
+        .nav-links .sign1{
+            height: 25px;
+            width: 25px;
+            border-radius: 50%;
+            background-color: gray;
+            position: absolute;
+            top: 2px;
+            left: 5px;
+        }
+        .sign #sin{
+            height: 10px;
+            width: 70px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            position: absolute;
+            top: 5px;
+            left: 30px;
+        }
+        .content{
+            text-align: left;
+            padding: 20px 50px 250rem;
+            font-size: 12px;
+            background-color: #84d6f0;
+            display: flex; 
+            gap: 20px;
+        }
+        .content .list1{
+            height: 180px;
+            width: 150px;
+            display: inline-block;
+            border-radius: 10%;
+            background-color: white;
+            position: absolute;
+        }
+        .content .list2{
+            height: 180px;
+            width: 150px;
+            display: inline-block;
+            border-radius: 10%;
+            top: 170px;
+            left: 210px;
+            background-color: white;
+            position: absolute;
+        }
+        .content .list3{
+            height: 180px;
+            width: 150px;
+            display: inline-block;
+            border-radius: 10%;
+            top: 170px;
+            left:370px;
+            background-color: white;
+            position: absolute;
+        }
+        .content .list4{
+            height: 180px;
+            width: 150px;
+            display: inline-block;
+            border-radius: 10%;
+            background-color: white;
+            position: absolute;
+            top: 170px;
+            left:530px;
+        }
+        .content .list5{
+            height: 180px;
+            width: 150px;
+            display: inline-block;
+            border-radius: 10%;
+            background-color: white;
+            position: absolute;
+            top: 170px;
+            left: 690px;
+        }
+        .content .list6{
+            height: 180px;
+            width: 150px;
+            display: inline-block;
+            border-radius: 10%;
+            background-color: white;
+            position: absolute;
+            top:170px;
+            left: 850px;
+        }
+        .content .list7{
+            height: 180px;
+            width: 150px;
+            border-radius: 10%;
+            display: inline-block;
+            background-color: white;
+            position: absolute;
+            top:170px;
+            left: 1020px;
+        }
+        .list1 img{
+            height:100px;
+            width:100px;
+            display: inline-block;
+            position: absolute;
+            top: 20px;
+            left: 12px;
+        }
+        .list2 img{
+            height:100px;
+            width:100px;
+            display: inline-block;
+            position: absolute;
+            top: 20px;
+            left: 12px;
+        }
+        .list3 img{
+            height:100px;
+            width:100px;
+            display: inline-block;
+            position: absolute;
+            top: 20px;
+            left: 12px;
+        }
+        .list4 img{
+            height:100px;
+            width:100px;
+            display: inline-block;
+            position: absolute;
+            top: 20px;
+            left: 12px;
+        }
+        .list5 img{
+            height:100px;
+            width:100px;
+            display: inline-block;
+            position: absolute;
+            top:20px;
+            left: 12px;
+        }
+        .list6 img{
+            height:100px;
+            width:100px;
+            display: inline-block;
+            position: absolute;
+            top: 20px;
+            left: 12px;
+        }
+        .list7 img{
+            height:180px;
+            width:300px;
+            display: inline-block;
+
+        }
+        .list1 h6{
+            text-align: center;
+            font-size: 12px;
+            font-family: 'Times New Roman', Times, serif;
+            position: absolute;
+            top: 120px;
+            left: 30px;
+        }
+        .list2 h6{
+            text-align: center;
+            font-size: 12px;
+            font-family: 'Times New Roman', Times, serif;
+            position: absolute;
+            top: 120px;
+            left: 30px;
+        }
+        .list3 h6{
+            text-align: center;
+            font-size: 12px;
+            font-family: 'Times New Roman', Times, serif;
+            position: absolute;
+            top: 120px;
+            left: 30px;
+        }
+        .list4 h6{
+            text-align: center;
+            font-size: 12px;
+            font-family: 'Times New Roman', Times, serif;
+            position: absolute;
+            top: 120px;
+            left: 30px;
+        }
+        .list5 h6{
+            text-align: center;
+            font-size: 12px;
+            font-family: 'Times New Roman', Times, serif;
+            position: absolute;
+            top: 120px;
+            left: 30px;
+        }
+        .list6 h6{
+            text-align: center;
+            font-size: 12px;
+            font-family: 'Times New Roman', Times, serif;
+            position: absolute;
+            top: 120px;
+            left: 30px;
+        }
+        .rect{
+            height: 80px;
+            width: 630px;
+            background-color: white;
+            position: absolute;
+            top:360px;
+            left: 50px;
+        }
+        .rect img{
+            height: 50px;
+            width: 50px;
+            position: absolute;
+            top:10px;
+            left:10px;
+        }
+        .inside p{
+            font-size:20px;
+            font-family: 'Times New Roman', Times, serif;
+            position: absolute;
+            left: 80px;
+            top: 20px;
+        }
+        .rect .borders{
+            height: 30px;
+            width: 150px;
+            position: absolute;
+            top:25px;
+            left: 430px;
+            border: 2px solid darkblue;
+            color: #1495bd;
+        }
+        .rect #dr1{
+            height: 10px;
+            width: 100px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font: bold;
+            position: absolute;
+            top: 35px;
+            left: 460px;
+        }
+        .rect1{
+            height: 80px;
+            width: 620px;
+            background-color: white;
+            position: absolute;
+            top:360px;
+            left: 700px;
+        }
+        .rect1 img{
+            height: 50px;
+            width: 50px;
+            position: absolute;
+            top:10px;
+            left:10px;
+        }
+        .inside1 p{
+            font-size: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            position: absolute;
+            left: 100px;
+            top: 20px;
+        }
+        .rect1 .borders1{
+            height: 30px;
+            width: 150px;
+            position: absolute;
+            top:25px;
+            left: 430px;
+            border: 2px solid darkblue;
+            color: #1495bd;
+        }
+        .rect1 #ds1{
+            height: 10px;
+            width: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font: bold;
+            position: absolute;
+            top: 35px;
+            left: 475px;
+        }
+        .hush img{
+            height: 200px;
+            width: 410px;
+            position: absolute;
+            top:450px;
+            left: 50px;
+        }
+        .smart img{
+            height:200px;
+            width:410px;
+            position: absolute;
+            top:450px;
+            left: 480px;
+        }
+        .spending img{
+            height: 200px;
+            width: 410px;
+            position: absolute;
+            top: 450px;
+            left:910px;
+        }
+        .content .flight{
+            height: 300px;
+            width: 1270px;
+            background-color: white;
+            border: 1em solid lightblue;
+            position: absolute;
+            top: 670px;
+            left: 50px;
+        }
+        .flight .img1{
+            height: 70px;
+            width: 300px;
+            position: absolute;
+            top: 8px;
+            left: 20px;
+        }
+        .flight .img2{
+            height: 50px;
+            width: 200px;
+            position: absolute;
+            top: 10px;
+            left:1000px;
+        }
+        .flight .img3{
+            height: 120px;
+            width: 1100px;
+            position: absolute;
+            top:100px;
+            left:20px;
+        }
+        .content .app{
+            height: 600px;
+            width: 1280px;
+            border: 1em solid lightskyblue;
+            background-color: white;
+            position: absolute;
+            top:1000px;
+            left:50px;
+        }
+        .app .img4{
+            height: 100px;
+            width: 140px;
+            position: absolute;
+            top:70px;
+            left:100px;
+        }
+        .app p{
+            font-size: 35px;
+            font-family: Arial, Helvetica, sans-serif;
+            position: absolute;
+            top: 200px;
+            left: 100px;
+        }
+        .app #account{
+            color: aqua;
+            font-size: 35px;
+            font-family: Arial, Helvetica, sans-serif;
+            position: absolute;
+            top: 240px;
+            left:280px;
+        }
+        .app #account1{
+            color: aqua;
+            font-size: 35px;
+            font-family: Arial, Helvetica, sans-serif;
+            position: absolute;
+            top: 280px;
+            left:100px;
+        }
+        .app #bank{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            position: absolute;
+            top:350px;
+            left:100px;
+            justify-content: space-between;
+        }
+        .app .img5{
+            height: 550px;
+            width: 600px;
+            position: absolute;
+            top: 20px;
+            left: 590px;
+        }
+        .app .img6{
+            height: 50px;
+            width: 180px;
+            position: absolute;
+            top: 440px;
+            left: 90px;
+        }
+        .app .img7{
+            height: 50px;
+            width: 180px;
+            position: absolute;
+            top: 440px;
+            left:290px;
+        }
+        .content .time{
+            height: 80px;
+            width:1260px;
+            background-color: rgb(15, 92, 128);
+            position: absolute;
+            top: 1600px;
+            left: 60px;
+        }
+        .time .img8{
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            position: absolute;
+            top: 15px;
+            left:20px;
+        }
+        .time #time1{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: white;
+            position: absolute;
+            top:25px;
+            left:100px;
+        }
+        .time .time2{
+            height: 30px;
+            width: 150px;
+            position: absolute;
+            top:25px;
+            left: 1100px;
+            border: 2px solid white;
+            color:white;
+        }
+        .time #ti1{
+            height: 10px;
+            width: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font: bold;
+            position: absolute;
+            top: 35px;
+            left: 1145px;
+            color: white;
+        }
+        .content .Credit1{
+            height: 600px;
+            width: 630px;
+            position: absolute;
+            top: 1690px;
+            left: 60px;
+            background-color: #7fd0e9;
+        }
+        .Credit1 .img9{
+            position: absolute;
+            top: 40px;
+            left: 40px;
+        }
+        .Credit1 .Credit2{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            position: absolute;
+            top:55px;
+            left:100px;
+        }
+        .Credit1 .Credit3{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            position: absolute;
+            top:100px;
+            left:40px;
+        }
+        .Credit1 .Credit4{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            position: absolute;
+            top:135px;
+            left:40px;
+            color:rgb(27, 132, 167);
+        }
+        .Credit1 #Credit5{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top:180px;
+            left:40px;
+        }
+        .Credit1 .Credit6{
+            height: 30px;
+            width: 150px;
+            border-radius: 20%;
+            position: absolute;
+            top:240px;
+            left: 40px;
+            border: 2px solid darkblue;
+        }
+        .Credit1 #cri{
+            height: 10px;
+            width: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font: bold;
+            position: absolute;
+            top: 250px;
+            left: 80px;
+        }
+        .Credit1 .img10{
+            height: 35px;
+            width: 200px;
+            position: absolute;
+            top: 235px;
+            left:200px;
+        }
+        .Credit1 .img11{
+            height: 400px;
+            width: 630px;
+            position: absolute;
+            top:280px;
+        }
+        .content .Credit11{
+            height: 600px;
+            width: 620px;
+            position: absolute;
+            top: 1690px;
+            left: 700px;
+            background-color: #7fd0e9;
+        }
+        .Credit11 .img12{
+            position: absolute;
+            top: 40px;
+            left: 40px;
+        }
+        .Credit11 .Credit31{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            position: absolute;
+            top:100px;
+            left:40px;
+        }
+        .Credit11 .Credit41{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            position: absolute;
+            top:135px;
+            left:40px;
+            color:rgb(27, 132, 167);
+        }
+        .Credit11 #Credit51{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top:180px;
+            left:40px;
+        }
+        .Credit11 .Credit61{
+            height: 30px;
+            width: 150px;
+            border-radius: 20%;
+            position: absolute;
+            top:240px;
+            left: 40px;
+            border: 2px solid darkblue;
+        }
+        .Credit11 #dit1{
+            height: 10px;
+            width: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font: bold;
+            position: absolute;
+            top: 250px;
+            left: 80px;
+        } 
+        .Credit11 .img13{
+            height: 400px;
+            width: 630px;
+            position: absolute;
+            top:280px;
+        }
+        .content .money1{
+            height:600px;
+            width: 1260px;
+            background-color: white;
+            position: absolute;
+            top: 2400px;
+            left: 60px;
+        }
+        .money1 .img14{
+            height: 100px;
+            width: 100px;
+            position: absolute;
+            top: 60px;
+            left: 60px;
+        }
+        .money1 .money2{
+            font-size: 30px;
+            font-family: Arial, Helvetica, sans-serif;
+            font: bold;
+            position: absolute;
+            top: 150px;
+            left: 40px;
+        }
+        .money1 .money3{
+            font-size: 33px;
+            font-family: Arial, Helvetica, sans-serif;
+            font: bold;
+            color: #1495bd;
+            position: absolute;
+            top: 220px;
+            left: 40px;
+        }
+        .money1 #money4{
+            font-size: 16px;
+            font-family: Arial, Helvetica, sans-serif;
+            font: bold;
+            position: absolute;
+            top: 320px;
+            left: 40px;
+        }
+        .money1 .money4{
+            height: 30px;
+            width: 150px;
+            background-color: darkblue;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 20%;
+            position: absolute;
+            top:390px;
+            left: 40px;
+        }
+        .money1 #ss4{
+            height: 10px;
+            width: 120px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font: bold;
+            position: absolute;
+            top: 398px;
+            left: 65px;
+            color: white;
+        }
+        .money1 .money5{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            position: absolute;
+            top: 460px;
+            left: 40px;
+        }
+        .money1 .money6{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            position: absolute;
+            top: 504px;
+            left: 142px;
+            color: #1495bd;
+        }
+        .money1 .img15{
+            height: 550px;
+            width: 600px;
+            position: absolute;
+            top: 30px;
+            left: 650px;
+        }
+        .content .Business1{
+            height:600px;
+            width: 1260px;
+            background-color: white;
+            position: absolute;
+            top: 3020px;
+            left:60px;
+        }
+        .Business1 .img16{
+            height: 100px;
+            width: 100px;
+            position: absolute;
+            top: 80px;
+            left: 80px;
+        }
+        .Business1 .Business2{
+            font-size: 30px;
+            font-family: Arial, Helvetica, sans-serif;
+            font: bold;
+            position: absolute;
+            top: 200px;
+            left: 80px;
+        }
+        .Business1 .Business3{
+            font-size: 33px;
+            font-family: Arial, Helvetica, sans-serif;
+            font: bold;
+            color: #1495bd;
+            position: absolute;
+            top: 240px;
+            left: 80px;
+        }
+        .Business1 .Business4{
+            font-size: 16px;
+            font-family: Arial, Helvetica, sans-serif;
+            font: bold;
+            position: absolute;
+            top: 300px;
+            left: 80px;
+        }
+        .Business1 .Business5{
+            height: 40px;
+            width: 150px;
+            background-color: darkblue;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 20%;
+            position: absolute;
+            top:380px;
+            left: 80px;
+        }
+        .Business1 #ss5{
+            height: 10px;
+            width: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font: bold;
+            position: absolute;
+            top: 390px;
+            left: 120px;
+            color: white;
+        }
+        .Business1 .img17{
+            height: 560px;
+            width: 600px;
+            position: absolute;
+            top: 30px;
+            left: 630px;
+        }
+        .content .follow{
+            height:500px;
+            width: 1260px;
+            background-color: white;
+            position: absolute;
+            top: 3650px;
+            left:60px;
+        }
+        .follow #follow1{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 40px;
+            left: 60px;
+        }
+        .follow .follow11{
+            height: 10px;
+            width: 990px;
+            position: absolute;
+            top: 40px;
+            left:200px;
+            border-bottom: 2px solid gray;
+        }
+        .follow #follow2{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 80px;
+            left: 60px;
+        }
+        .follow .follow21{
+            height: 10px;
+            width: 990px;
+            position: absolute;
+            top: 80px;
+            left:200px;
+            border-bottom: 2px solid gray;
+        }
+        .follow #follow3{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 120px;
+            left: 60px;
+        }
+        .follow .follow31{
+            height: 10px;
+            width: 1050px;
+            position: absolute;
+            top: 120px;
+            left:140px;
+            border-bottom: 2px solid gray;
+        }
+        .follow #follow4{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 160px;
+            left: 60px;
+        }
+        .follow .follow41{
+            height: 10px;
+            width: 975px;
+            position: absolute;
+            top: 160px;
+            left:215px;
+            border-bottom: 2px solid gray;
+        }
+        .follow #follow5{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 200px;
+            left: 60px;
+        }
+        .follow .follow51{
+            height: 10px;
+            width: 760px;
+            position: absolute;
+            top: 200px;
+            left:430px;
+            border-bottom: 2px solid gray;
+        }
+        .follow #follow6{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 240px;
+            left: 60px;
+        }
+        .follow .follow61{
+            height: 10px;
+            width: 925px;
+            position: absolute;
+            top: 240px;
+            left:265px;
+            border-bottom: 2px solid gray;
+        }
+        .follow #follow7{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 280px;
+            left: 60px;
+        }
+        .follow .follow71{
+            height: 10px;
+            width: 915px;
+            position: absolute;
+            top: 280px;
+            left:275px;
+            border-bottom: 2px solid gray;
+        }
+        .follow #follow8{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 320px;
+            left: 60px;
+        }
+        .follow .follow81{
+            height: 10px;
+            width: 965px;
+            position: absolute;
+            top: 320px;
+            left:225px;
+            border-bottom: 2px solid gray;
+        }
+        .follow #follow9{
+            font: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            position: absolute;
+            top: 360px;
+            left: 60px;
+        }
+        .follow .follow91{
+            height: 10px;
+            width: 925px;
+            position: absolute;
+            top: 360px;
+            left:265px;
+            border-bottom: 2px solid gray;
+        }
+        .follow .follow10{
+            font-size: 16px;
+            font-family: Arial, Helvetica, sans-serif;
+            font: bold;
+            position: absolute;
+            top: 420px;
+            left: 60px;
+        }
+        .follow .follow01{
+            height: 50px;
+            width: 200px;
+            position: absolute;
+            top: 420px;
+            left: 1000px;
+        }
+        footer{
+            background-color: white;
+            color: white;
+            text-align: center;
+            padding: 20px 0px 20px 0px;
+        }
+        footer .colo1{
+            padding: 10px;
+            background-color: #7fd0e9;
+        }
+        footer .colo2{
+            padding: 10px;
+            background-color: #1495bd;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <img class="logo" src="paytm logo.png">
+        <ul class="nav-links">
+            <li>Recharge & Bills 
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-compact-down" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.553 6.776a.5.5 0 0 1 .67-.223L8 9.44l5.776-2.888a.5.5 0 1 1 .448.894l-6 3a.5.5 0 0 1-.448 0l-6-3a.5.5 0 0 1-.223-.67"/>
+                </svg></a></li>
+            <li>Ticket Booking 
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-compact-down" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.553 6.776a.5.5 0 0 1 .67-.223L8 9.44l5.776-2.888a.5.5 0 1 1 .448.894l-6 3a.5.5 0 0 1-.448 0l-6-3a.5.5 0 0 1-.223-.67"/>
+                </svg></a></li>
+            <li>payments & Services 
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-compact-down" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.553 6.776a.5.5 0 0 1 .67-.223L8 9.44l5.776-2.888a.5.5 0 1 1 .448.894l-6 3a.5.5 0 0 1-.448 0l-6-3a.5.5 0 0 1-.223-.67"/>
+                </svg></a></li>
+            <li>Payment for Business
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-compact-down" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.553 6.776a.5.5 0 0 1 .67-.223L8 9.44l5.776-2.888a.5.5 0 1 1 .448.894l-6 3a.5.5 0 0 1-.448 0l-6-3a.5.5 0 0 1-.223-.67"/>
+                </svg></a></li>
+            <li>Company
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-compact-down" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.553 6.776a.5.5 0 0 1 .67-.223L8 9.44l5.776-2.888a.5.5 0 1 1 .448.894l-6 3a.5.5 0 0 1-.448 0l-6-3a.5.5 0 0 1-.223-.67"/>
+                </svg></a></li>
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-download" viewBox="0 0 16 16">
+                <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+                <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+                </svg>Download App</li>
+            <div class="sign">
+                <h1 class="sign1">
+                <li id="sin">Sign In </li>
+                </h1>
+            </div>
+        </ul>
+    </nav>
+    <div class="content">
+        <div class="Recharge">
+            <h1>Recharges & Bill Payments</h1>
+            <br>
+            <br>
+            <div class="list1">
+                <img src="mobile.png">
+                <div>
+                    <h6>Mobile<br> Recharge/Bill</h6>
+                </div>
+            </div>
+            <div class="list2">
+                <img src="electricity.png">
+                <div>
+                    <h6>Electricity<br> Bill</h6>
+                </div>
+            </div>
+            <div class="list3">
+                <img src="FASTag.png">
+                <div>
+                    <h6>FASTag <br>Recharge</h6>
+                </div>
+            </div>
+            <div class="list4">
+                <img src="DTH.png">
+                <div>
+                    <h6>DTH Recharge</h6>
+                </div>
+            </div>
+            <div class="list5">
+                <img src="emi.png">
+                <div>
+                    <h6>Lone EMI <br>Payment</h6>
+                </div>
+            </div>
+            <div class="list6">
+                <img src="all.png">
+                <div>
+                <h6>View All <br>Products</h6>
+                </div>
+            </div>
+            <div class="list7">
+                <img src="recharge.png">
+            </div>
+        </div>
+        <div class="rect">
+            <img src="cashback.png">
+            <div class="inside">
+                <p><b>Do mobile Recharge and win ₹100</b><br>cashback. Promo: TAKEITALL</p>
+                <div class="borders"></div>
+                <h6 id="dr1">Recharge Now -></h6>
+            </div>
+        </div>
+        <div class="rect1">
+            <img src="tower.png">
+            <div class="inside1">
+                <p><b>Broadband Recharge</b><br>Bill due? Pay now & get rewarded</p>
+                <div class="borders1"></div>
+                <h6 id="ds1">Pay Now -></h6>
+            </div>
+        </div>
+        <div class="hush">
+            <img src="hush.png">
+        </div>
+        <div class="smart">
+            <img src="smart.png">
+        </div>
+        <div class="spending">
+            <img src="spending.png">
+        </div>
+        <div class="flight">
+            <img  class="img1" src="flight.png">
+            <img class="img2" src="travel.png">
+            <img  class="img3" src="search.png">
+        </div>
+        <div class="app">
+            <img class="img4" src="paytm logo.png">
+            <p><b>Pay anyone directly<br> from your <p id="account"> bank<br></p> <p id="account1">account</p></b></p>
+            <p id="bank"> Pay anyone, everywhere. Make Contactless & secure <br> payments in-stores or online using Paytm UPI or<br>
+            Directly from your Bank Account. Plus, send &<br>
+            receive money from anyone.</p>
+            <img class="img5" src="pay.png">
+            <img class="img6" src="app store.png">
+            <img class="img7" src="google pay.png">
+        </div>
+        <div class="time">
+            <img class="img8" src="paytm logo.png">
+            <p id="time1">24X7 Trusted customer support to assign and help you in every step of your journey</p>
+            <div class="time2"></div>
+            <h6 id="ti1">Learn More -></h6>
+        </div>
+        <div class="Credit1">
+            <img class="img9" src="cridt.png">
+            <h6 class="Credit2">Credit cards</h6>
+            <h1 class="Credit3"> One destination for</h1>
+            <h1 class="Credit4">Credit Cards</h1>
+            <p id="Credit5">Paytm HDFC, SBI Card & Axis Bank Credit with<br> assured cashback and incredible offes.</p>
+            <div class="Credit6"></div>
+            <h6 id="cri">Apply now -></h6>
+            <img class="img10" src="sbi.png">
+            <img class="img11" src="card.png">
+        </div>
+        <div class="Credit11">
+            <img class="img12" src="borking.png">
+            <h1 class="Credit31"> Insurance Ka</h1>
+            <h1 class="Credit41">Super Market</h1>
+            <p id="Credit51">A Smart, Simple & Transparent Platform to Explore &<br> Purchase Insurance.</p>
+            <div class="Credit61"></div>
+            <h6 id="dit1">Get It Now -></h6>
+            <img class="img13" src="family.png">
+        </div>
+        <div class="money1">
+            <img class="img14" src="triangle.png">
+            <h1 class="money2">Switch to Paytm Money.<br>Pay Less, Trade More.</h1>
+            <h1 class="money3">Margine Trading Facility<br>(MTF) at 7.99%* p.a</h1>
+            <p id="money4"> Get up to 4X Buying Power on 1200+ Stocks at Low<br>
+            Interest Rates with Margin Trading Facility by Paytm<br>Money.</p>
+            <div class="money4"></div>
+            <h6 id="ss4">Invest With MTF -></h6>
+            <p class="money5">Investment in securities market are subject to market risks,read all the related documnets carefully<br>
+            before investing. The securities are quoted as an example and not as a recommendation. Margin Funding<br>
+            as subject to the Provisions of SEBI Circular CIR/MRD/DP/54/2017 dated june 13,2017, nd the terms and<br>
+            conditions mentioned in right and obligations statement issued-by the Paytm Money Limited. For detailed<br>
+            disclaimer please visit:<P class="money6">https://www.paymmoney.com</P></p>
+            <img class="img15" src="payment money.png">
+        </div>
+        <div class="Business1">
+            <img class="img16" src="paymen for business.png">
+            <h1 class="Business2">Accept payments</h1>
+            <h1 class="Business3">online & offline</h1>
+            <p class="Business4">Millions of small & big businessses use Paytm to<br>
+            accept payments anywhere any time with a wide<br> range of solutions for all kind of merchants</p>
+            <div class="Business5"> </div>
+            <h6 id="ss5">Learn More -></h6>
+            <img class="img17" src="business.png">
+        </div>
+        <div class="follow">
+            <h3  id="follow1"> + Investor Relations<h1 class="follow11"></h1></h3>
+            <h3 id="follow2"> + More about Paytm<h1 class="follow21"></h1></h3>
+            <h3 id="follow3"> + Company<h1 class="follow31"></h1></h3>
+            <h3 id="follow4"> + Recharge & pay bills<h1 class="follow41"></h1></h3>
+            <h3 id="follow5"> + Pay Loan EMI, Insurance Premiums & Education Free<h1 class="follow51"></h1></h3>
+            <h3 id="follow6"> + Book travel & Entertainment<h1 class="follow61"></h1></h3>
+            <h3 id="follow7"> + Investments & Miscellaneous<h1 class="follow71"></h1></h3>
+            <h3 id="follow8"> + Loan and Credit cards<h1 class="follow81"></h1></h3>
+            <h3 id="follow9"> + Financial Tool & Calculators<h1 class="follow91"></h1></h3>
+            <p class="follow10"> © 2025 Paytm</p>
+            <img class="follow01" src="follow us.png">
+        </div>
+    </div>
+    <footer>
+        <p class="colo1"></p>
+        <p class="colo2"></p>
+    </footer>
+</body>
+</html>
